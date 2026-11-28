@@ -257,7 +257,12 @@ var NAV = {
               sections: [
                 { title: "The Obligation of Hajj and Umrah", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/ObligationOfHajj.html" },
                 { title: "The Integrals of Hajj", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/IntegralsOfHajj.html" },
-                { title: "The Obligations of Hajj", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/ObligationsOfHajj.html" }
+                { title: "The Obligations of Hajj", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/ObligationsOfHajj.html" },
+                { title: "Umrah, and the Conditions of Tawaf", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/UmrahAndTawaf.html" },
+                { title: "The Sa'y, and Exiting Ihram", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/SayAndTahallul.html" },
+                { title: "The Prohibitions of Ihram", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/ProhibitionsOfIhram.html" },
+                { title: "Intercourse, Hunting, and the Two Sanctuaries", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/IntercourseAndHunting.html" },
+                { title: "Review of Hajj and Umrah", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/HajjReview.html" }
               ]
             }
           ],
