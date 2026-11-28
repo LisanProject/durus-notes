@@ -27,6 +27,7 @@ var NAV = {
           title: "Al-Ajrumiyyah",
           path: "/Classes/Nahw/Ajrumiyyah/Ajrumiyyah.html",
           downloadPdf: "/Downloads/Nahw/Ajrumiyyah.pdf",
+          courseDocs: "/Classes/Nahw/Ajrumiyyah/Ajrumiyyah.html#course-docs",
           chapters: [
             {
               id: "alkalam",
@@ -36,7 +37,8 @@ var NAV = {
                 { title: "Kalam", path: "/Classes/Nahw/Ajrumiyyah/Chapters/Kalam.html" },
                 { title: "Word Types (Ism, Fi'l, Harf)", path: "/Classes/Nahw/Ajrumiyyah/Chapters/WordTypes.html" },
                 { title: "Signs of the Ism", path: "/Classes/Nahw/Ajrumiyyah/Chapters/SignsOfIsm.html" },
-                { title: "Signs of the Fi'l", path: "/Classes/Nahw/Ajrumiyyah/Chapters/SignsOfFil.html" }
+                { title: "Signs of the Fi'l", path: "/Classes/Nahw/Ajrumiyyah/Chapters/SignsOfFil.html" },
+                { title: "Review of Al-Kalam", path: "/Classes/Nahw/Ajrumiyyah/Chapters/AlKalamReview.html" }
               ]
             },
             {
@@ -49,7 +51,8 @@ var NAV = {
                 { title: "Signs of Nasb", path: "/Classes/Nahw/Ajrumiyyah/Chapters/SignsOfNasb.html" },
                 { title: "Signs of Khafd", path: "/Classes/Nahw/Ajrumiyyah/Chapters/SignsOfKhafd.html" },
                 { title: "Signs of Jazm", path: "/Classes/Nahw/Ajrumiyyah/Chapters/SignsOfJazm.html" },
-                { title: "Al-Mu'rabat: Declined by Vowels or by Letters", path: "/Classes/Nahw/Ajrumiyyah/Chapters/MurabatVowelsLetters.html" }
+                { title: "Al-Mu'rabat: Declined by Vowels or by Letters", path: "/Classes/Nahw/Ajrumiyyah/Chapters/MurabatVowelsLetters.html" },
+                { title: "Review of Al-I'rab", path: "/Classes/Nahw/Ajrumiyyah/Chapters/AlIrabReview.html" }
               ]
             },
             {
@@ -59,7 +62,8 @@ var NAV = {
               sections: [
                 { title: "The Three Verb Types and Their Base Rulings", path: "/Classes/Nahw/Ajrumiyyah/Chapters/VerbTypesAndRulings.html" },
                 { title: "The Ten Particles That Cause Nasb", path: "/Classes/Nahw/Ajrumiyyah/Chapters/NawasibOfMudari.html" },
-                { title: "The Eighteen Particles That Cause Jazm", path: "/Classes/Nahw/Ajrumiyyah/Chapters/JawazimOfMudari.html" }
+                { title: "The Eighteen Particles That Cause Jazm", path: "/Classes/Nahw/Ajrumiyyah/Chapters/JawazimOfMudari.html" },
+                { title: "Review of Bab al-Af'al", path: "/Classes/Nahw/Ajrumiyyah/Chapters/VerbsReview.html" }
               ]
             }
           ]
@@ -567,6 +571,7 @@ var NAV = {
           title: "Nuzhat al-Nazar",
           path: "/Classes/Hadith/NuzhatAlnazar/NuzhatAlnazar.html",
           downloadPdf: "/Downloads/Hadith/NuzhatAlnazar.pdf",
+          courseDocs: "/Classes/Hadith/NuzhatAlnazar/NuzhatAlnazar.html#course-docs",
           chapters: [
             {
               id: "foundations",
