@@ -268,9 +268,22 @@ var NAV = {
                 { title: "Intercourse, Hunting, and the Two Sanctuaries", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/IntercourseAndHunting.html" },
                 { title: "Review of Hajj and Umrah", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/HajjReview.html" }
               ]
+            },
+            {
+              id: "sale",
+              title: "Chapter 7: Sale",
+              path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/SaleIntro.html",
+              sections: [
+                { title: "Learning Before Dealing, and the Formula of Sale", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/SaleFormula.html" },
+                { title: "The Two Contracting Parties", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/ContractingParties.html" },
+                { title: "The Item Sold", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/ItemSold.html" },
+                { title: "Riba in Sales", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/RibaSales.html" },
+                { title: "The Options to Rescind", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/Options.html" },
+                { title: "Prohibited Dealings in the Market", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/ProhibitedSales.html" },
+                { title: "Review of Bab al-Buyu'", path: "/Classes/Fiqh/MukhtasarAllatif/Chapters/SaleReview.html" }
+              ]
             }
-          ],
-          topics: [{ title: "Buyu' - Sales" }]
+          ]
         },
         {
           id: "matnabishuja",
