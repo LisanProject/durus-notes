@@ -384,6 +384,7 @@ var NAV = {
           title: "Sharh al-Aqbawi (Aqidah Tawhidiyyah)",
           path: "/Classes/Aqidah/SharhAlaqbawi/SharhAlaqbawi.html",
           downloadPdf: "/Downloads/Aqidah/SharhAlaqbawi.pdf",
+          courseDocs: "/Classes/Aqidah/SharhAlaqbawi/SharhAlaqbawi.html#course-docs",
           chapters: [
             {
               id: "foundations",
@@ -401,7 +402,8 @@ var NAV = {
               sections: [
                 { title: "Existence, Pre-Eternity, and Everlastingness", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/WujudQidamBaqa.html" },
                 { title: "Unlike Creation, Dependent on Nothing", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/MukhalafahQiyam.html" },
-                { title: "Divine Oneness in Essence, Attributes, and Acts", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/Wahdaniyyah.html" }
+                { title: "Divine Oneness in Essence, Attributes, and Acts", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/Wahdaniyyah.html" },
+                { title: "Review of Chapters 1 and 2", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/AttributesReview.html" }
               ]
             },
             {
@@ -426,7 +428,8 @@ var NAV = {
               title: "Chapter 5: Certainty and Objections",
               path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/CertaintyIntro.html",
               sections: [
-                { title: "Certainty, the Ahad Hadith, and Common Misconceptions", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/CertaintyAndMisconceptions.html" }
+                { title: "Certainty, the Ahad Hadith, and Common Misconceptions", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/CertaintyAndMisconceptions.html" },
+                { title: "Review of Chapters 3 to 5", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/ProofsReview.html" }
               ]
             },
             {
@@ -434,7 +437,14 @@ var NAV = {
               title: "Chapter 6: The Prophets and the Unseen",
               path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/ProphetsIntro.html",
               sections: [
-                { title: "The Prophets and the Unseen (Sam'iyyat)", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/ProphetsAndSamiyyat.html" }
+                { title: "Isma, Tabligh, and What the Sam'iyyat Are", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/ProphetsAndSamiyyat.html" },
+                { title: "The Last Day: the Reckoning, the Grave, the Sirat, and the Mizan", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/Samiyyat.html" },
+                { title: "The Throne, the Footstool, and the Revealed Books", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/ThroneFootstoolBooks.html" },
+                { title: "The Messengers, Their Communities, and the Israiliyyat", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/MessengersIsrailiyyat.html" },
+                { title: "The Pond, the Pleasures of the Garden, and the Awliya", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/HawdGardenAwliya.html" },
+                { title: "The Isra and the Mi'raj, the Barzakh, and the Martyrs", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/IsraBarzakh.html" },
+                { title: "Intercession, the Signs of the Hour, Repentance, and the Decree", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/ShafaahSignsDecree.html" },
+                { title: "Review of Chapter 6", path: "/Classes/Aqidah/SharhAlaqbawi/Chapters/ProphetsReview.html" }
               ]
             }
           ]
